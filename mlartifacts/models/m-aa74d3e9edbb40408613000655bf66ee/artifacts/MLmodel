@@ -1,0 +1,22 @@
+artifact_path: /home/kirthans/da3408/da3408-mnist-mlp-repro/mlartifacts/models/m-aa74d3e9edbb40408613000655bf66ee/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.9.25
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.6.1
+mlflow_version: 3.1.4
+model_id: m-aa74d3e9edbb40408613000655bf66ee
+model_size_bytes: 3264414
+model_uuid: m-aa74d3e9edbb40408613000655bf66ee
+prompts: null
+run_id: b57a543f3ecb4330b3f3781074456ba5
+utc_time_created: '2026-08-30 17:13:54.875731'
