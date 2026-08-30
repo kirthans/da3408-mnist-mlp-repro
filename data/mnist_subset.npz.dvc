@@ -1,0 +1,5 @@
+outs:
+- md5: 9f5174943f6f423968fb57d8f2631fb8
+  size: 1248543
+  hash: md5
+  path: mnist_subset.npz
